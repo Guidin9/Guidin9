@@ -12,8 +12,8 @@ Final-year Software Engineering student at Eastern Mediterranean University. I b
 | [Live Meter](https://github.com/Guidin9/sarj-metre) | Live charging current and network speed in Android's status bar. | Kotlin, Jetpack Compose |
 | [MergeLanes](https://github.com/Guidin9/mergelanes) | Uses every internet connection at once, with a lane for each app: downloads are merged, games stay on the lowest-ping link. | Go |
 | [On Air](https://github.com/Guidin9/onair-ble) | Lights the "On Air" sign at the door when the camera or microphone is on: Windows app, ESP32-C3 firmware and a 3D-printed enclosure. | C#, .NET, ESP32-C3 |
-| [EpiRate](https://github.com/Guidin9/epirate) | IMDb episode ratings inside the Prime Video player, in 12 languages. | JavaScript, Manifest V3 |
 | [Prizma](https://github.com/Guidin9/prizma) | Open-source RGB lighting software for the Redragon K617 Fizz keyboard: effects, music and screen sync, per-key layers. | Rust, Tauri, Svelte |
+| [EpiRate](https://github.com/Guidin9/epirate) | IMDb episode ratings inside the Prime Video player, in 12 languages. | JavaScript, Manifest V3 |
 | [Server room heatmap](https://github.com/Guidin9/server-room-heatmap) | Temperature from ten points in a server rack, shown as a live 3D heatmap. | ESP32-S3, Node.js, Three.js |
 | [claude-usage-footer](https://github.com/Guidin9/claude-usage-footer) | Claude Code plugin that keeps the remaining usage limit in the footer. | TypeScript |
 | [liquid-glass-design](https://github.com/Guidin9/liquid-glass-design) | Claude Code skill for Apple Liquid Glass style interfaces. | Compose, CSS, WinUI |
