@@ -8,8 +8,8 @@ Final-year Software Engineering student at Eastern Mediterranean University. I b
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Warpshot](https://github.com/Guidin9/warpshot) | End-to-end encrypted transfer of screenshots, text and files between Android and Windows. One hotkey, no account. | Rust, Tauri, Kotlin |
 | [Live Meter](https://github.com/Guidin9/sarj-metre) | Live charging current and network speed in Android's status bar. | Kotlin, Jetpack Compose |
+| [Warpshot](https://github.com/Guidin9/warpshot) | End-to-end encrypted transfer of screenshots, text and files between Android and Windows. One hotkey, no account. | Rust, Tauri, Kotlin |
 | [MergeLanes](https://github.com/Guidin9/mergelanes) | Uses every internet connection at once, with a lane for each app: downloads are merged, games stay on the lowest-ping link. | Go |
 | [On Air](https://github.com/Guidin9/onair-ble) | Lights the "On Air" sign at the door when the camera or microphone is on: Windows app, ESP32-C3 firmware and a 3D-printed enclosure. | C#, .NET, ESP32-C3 |
 | [Prizma](https://github.com/Guidin9/prizma) | Open-source RGB lighting software for the Redragon K617 Fizz keyboard: effects, music and screen sync, per-key layers. | Rust, Tauri, Svelte |
